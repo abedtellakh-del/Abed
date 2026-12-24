@@ -1,0 +1,6 @@
+{
+  "name": "فلتر الكابتن",
+  "description": "مساعد ذكي لقبول ورفض طلبات التوصيل تلقائياً على تطبيقات مثل جيني وبترا رايد الأردني حسب السعر ومدة الوصول إلى العميل.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

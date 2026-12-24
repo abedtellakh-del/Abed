@@ -1,0 +1,106 @@
+<resources>
+    <string name="app_name">فلتر الكابتن</string>
+    <string name="app_subtitle">مساعد الطلبات الذكي للأردن</string>
+
+    <!-- Accessibility Service -->
+    <string name="accessibility_service_label">فلتر الكابتن — قراءة وقبول الطلبات</string>
+    <string name="accessibility_service_description">يقرأ سعر الطلب ومدة الوصول على شاشة تطبيقات التوصيل المفعلة (مثل جيني وبترا رايد) ويضغط قبول أو رفض تلقائياً حسب الشروط التي تحددها. لا يتم إرسال أي بيانات خارج جهازك.</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_rules">القواعد</string>
+    <string name="nav_apps">التطبيقات</string>
+    <string name="nav_history">السجل</string>
+
+    <!-- Service Status -->
+    <string name="status_connected">خدمة الشاشة متصلة</string>
+    <string name="status_disconnected">خدمة الشاشة غير مفعلة</string>
+    <string name="status_filter_active">الفلتر الذكي يعمل</string>
+    <string name="status_filter_paused">الفلتر متوقف مؤقتاً</string>
+    <string name="action_enable_service">تفعيل خدمة الشاشة</string>
+    <string name="action_open_settings">فتح إعدادات الوصول</string>
+    <string name="action_start_filter">تشغيل الفلتر</string>
+    <string name="action_pause_filter">إيقاف مؤقت</string>
+
+    <!-- Prominent Disclosure -->
+    <string name="disclosure_title">تفعيل خدمة إمكانية الوصول</string>
+    <string name="disclosure_body">لفحص طلبات التوصيل على الشاشة وتنفيذ القبول أو الرفض تلقائياً في تطبيقات مثل جيني وبترا رايد، يحتاج فلتر الكابتن إلى إذن إمكانية الوصول.\n\n• يقرأ التطبيق فقط نص الطلب (السعر ووقت الوصول وأزرار القبول/الرفض) ضمن التطبيقات التي تحددها أنت.\n• لا يجمع أو يرسل أي بيانات شخصية أو موقعك خارج جهازك.\n• يمكنك إيقاف الخدمة في أي وقت من إعدادات الهاتف.</string>
+    <string name="disclosure_accept">موافق، فتح الإعدادات</string>
+    <string name="disclosure_cancel">لاحقاً</string>
+
+    <!-- Modes -->
+    <string name="mode_title">نمط القرار التلقائي</string>
+    <string name="mode_auto_both">ذكي كامل</string>
+    <string name="mode_auto_both_desc">قبول ورفض تلقائي</string>
+    <string name="mode_accept_only">قبول فقط</string>
+    <string name="mode_accept_only_desc">يقبل المطابق ويترك الباقي</string>
+    <string name="mode_notify_only">إشعار فقط</string>
+    <string name="mode_notify_only_desc">يحلل الطلب دون النقر</string>
+
+    <!-- Rules & Units -->
+    <string name="currency_jod">د.أ</string>
+    <string name="unit_min">دقيقة</string>
+    <string name="unit_min_short">د</string>
+    <string name="unit_km">كم</string>
+    <string name="unit_sec">ثانية</string>
+    <string name="rule_min_price">أقل سعر للطلب</string>
+    <string name="rule_max_price">الحد الأقصى للسعر</string>
+    <string name="rule_max_eta">أقصى مدة للوصول للعميل</string>
+    <string name="rule_min_rate">الحد الأدنى للعائد لكل دقيقة</string>
+    <string name="rule_delay">مهلة قبل النقر التلقائي</string>
+    <string name="rule_vibration">اهتزاز عند اتخاذ قرار</string>
+    <string name="rule_notifications">إشعار ملخص بكل قرار</string>
+
+    <!-- Home -->
+    <string name="home_active_apps">التطبيقات المفعلة</string>
+    <string name="home_today_stats">ملخص قراراتك</string>
+    <string name="home_accepted">مقبولة</string>
+    <string name="home_declined">مرفوضة</string>
+    <string name="home_total_value">قيمة المقبولة</string>
+    <string name="home_launch_simulator">تجربة الفلتر على شاشة محاكاة</string>
+    <string name="home_simulator_subtitle">اختبر القبول والرفض على طلب جيني أو بترا رايد فوراً</string>
+    <string name="home_recent_title">آخر القرارات</string>
+    <string name="home_view_all">عرض السجل</string>
+
+    <!-- Apps -->
+    <string name="apps_title">تطبيقات التوصيل</string>
+    <string name="apps_subtitle">تحكم بالتطبيقات المشمولة وخصص شروط كل تطبيق</string>
+    <string name="apps_add_custom">إضافة تطبيق جديد</string>
+    <string name="apps_using_global">يطبق القواعد العامة</string>
+    <string name="apps_using_custom">قواعد مخصصة</string>
+    <string name="apps_edit">تعديل الإعدادات</string>
+    <string name="apps_delete">حذف التطبيق</string>
+    <string name="apps_save">حفظ التغييرات</string>
+    <string name="apps_cancel">إلغاء</string>
+
+    <!-- History -->
+    <string name="history_title">سجل القرارات</string>
+    <string name="history_empty_title">لا توجد قرارات مسجلة بعد</string>
+    <string name="history_empty_desc">عندما يعمل الفلتر على جيني أو بترا رايد أو عند تجربة المحاكي، ستظهر جميع الطلبات المقبولة والمرفوضة هنا.</string>
+    <string name="history_clear_all">مسح السجل</string>
+    <string name="history_filter_all">الكل</string>
+    <string name="history_filter_accepted">مقبولة</string>
+    <string name="history_filter_declined">مرفوضة</string>
+    <string name="history_filter_simulated">تجريبية</string>
+    <string name="history_badge_simulated">تجريبي</string>
+    <string name="decision_accepted">تمت الموافقة</string>
+    <string name="decision_declined">تم الرفض</string>
+    <string name="decision_notify">تنبيه فقط</string>
+
+    <!-- Simulator -->
+    <string name="sim_title">محاكي الشاشة التجريبي</string>
+    <string name="sim_subtitle">يعمل بنفس محرك قراءة النصوص وقواعد الفلتر الحقيقية</string>
+    <string name="sim_run_auto">تشغيل الفحص الذكي</string>
+    <string name="sim_save_to_log">حفظ النتيجة في السجل</string>
+    <string name="sim_raw_text_tab">اختبار نص شاشة</string>
+    <string name="sim_offer_card_tab">بطاقة طلب</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_name">قرارات فلتر الكابتن</string>
+    <string name="notif_channel_desc">إشعارات موجزة عند قبول أو رفض طلب توصيل تلقائياً</string>
+
+    <!-- Theme -->
+    <string name="theme_system">تلقائي</string>
+    <string name="theme_dark">ليلي</string>
+    <string name="theme_light">نهاري</string>
+</resources>
